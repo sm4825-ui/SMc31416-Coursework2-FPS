@@ -10,17 +10,6 @@
 
 void ADartLauncher::Use()
 {
-    UE_LOG(LogTemp, Warning, TEXT("DartLauncher::Use fired."));
-
-    if (GEngine)
-    {
-        GEngine->AddOnScreenDebugMessage(
-            -1,
-            5.0f,
-            FColor::Yellow,
-            TEXT("Using the dart launcher!"));
-    }
-
     if (!OwningCharacter || !ToolMeshComponent || !ProjectileClass)
     {
         UE_LOG(LogTemp, Warning,
